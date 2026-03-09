@@ -1,0 +1,100 @@
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #75c9e3;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #043769;
+    margin-bottom: 20px;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: right;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    width: 60%;
+}
+
+input, textarea, select {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.package {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 60%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.package h2 {
+    color: #28a745;
+}
+
+.slides img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.social-icon {
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode form,
+.dark-mode .package {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+.dark-mode button {
+    background-color: #444;
+    color: #fff;
+}
+
+.dark-mode button:hover {
+    background-color: #666;
+}
